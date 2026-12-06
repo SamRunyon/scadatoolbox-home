@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScadaToolbox</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #0e1116; color: #e8e8e8; min-height: 100vh; }
+  header { padding: 48px 24px 16px; text-align: center; }
+  header h1 { margin: 0; font-size: 2.4rem; letter-spacing: -0.03em; color: #ff6b35; }
+  header p { margin: 8px 0 0; color: #9aa0a6; font-size: 1.05rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; max-width: 1100px; margin: 32px auto 48px; padding: 0 20px; }
+  a.card { display: block; text-decoration: none; color: inherit; background: #1a1e26; border: 1px solid #2a303a; border-radius: 14px; padding: 22px 20px; transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
+  a.card:hover { transform: translateY(-3px); border-color: #ff6b35; box-shadow: 0 8px 24px rgba(255, 107, 53, 0.15); }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #ff6b35; margin-bottom: 8px; }
+  a.card h2 { margin: 0 0 8px; font-size: 1.25rem; }
+  a.card p { margin: 0; color: #b0b6bd; font-size: 0.95rem; line-height: 1.45; }
+  .url { margin-top: 12px; font-size: 0.8rem; color: #7d8690; }
+  footer { text-align: center; color: #666; font-size: 0.85rem; padding-bottom: 28px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ScadaToolbox</h1>
+  <p>Tools for the field. Pick one and go.</p>
+</header>
+<main class="grid">
+  <a class="card" href="https://udcmath.scadatoolbox.com"><div class="tag">CygNet</div><h2>UDC Match</h2><p>Match CygNet UDCs, meter types, and facility lists. Import, map, and export.</p><div class="url">udcmath.scadatoolbox.com</div></a>
+  <a class="card" href="https://plcsim.scadatoolbox.com"><div class="tag">Training</div><h2>PLC Sim</h2><p>ControlLogix-style ladder simulator with a live control panel, timers, and a ladder wizard.</p><div class="url">plcsim.scadatoolbox.com</div></a>
+  <a class="card" href="https://ignwizard.scadatoolbox.com"><div class="tag">Ignition</div><h2>Ignition Wizard</h2><p>Guided setup and helpers for Ignition SCADA projects.</p><div class="url">ignwizard.scadatoolbox.com</div></a>
+  <a class="card" href="https://ign.scadatoolbox.com"><div class="tag">Cert</div><h2>Ignition Core Practice</h2><p>Practice questions for the Ignition Core certification exam.</p><div class="url">ign.scadatoolbox.com</div></a>
+  <a class="card" href="https://workorders.scadatoolbox.com"><div class="tag">Ops</div><h2>Work Orders</h2><p>Create and track field work orders separate from the UDC tools.</p><div class="url">workorders.scadatoolbox.com</div></a>
+  <a class="card" href="https://scadalite.scadatoolbox.com"><div class="tag">Lite</div><h2>SCADA Lite</h2><p>Lighter SCADA utilities when you do not need the full toolbox.</p><div class="url">scadalite.scadatoolbox.com</div></a>
+</main>
+<footer>ScadaToolbox</footer>
+</body>
+</html>
